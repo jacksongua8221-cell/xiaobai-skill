@@ -1,0 +1,5 @@
+﻿interface:
+  display_name: "小白架构师"
+  short_description: "用大白话追问需求并产出前后端架构、多Agent协作和项目记忆体"
+  default_prompt: "使用 $xiaobai 为我的网站、App或小程序规划架构，先用大白话反复问清楚需求，再输出方案、Agent分工、PROJECT_MANUAL记忆体和执行规则"
+
